@@ -10,9 +10,9 @@
             oninput={handleInput}
         ></textarea>
         <p id="count" class={countClass}>
-            <span if:true={isOver} aria-hidden="true">&#9888; </span>
+            <span lwc:if={isOver} aria-hidden="true">&#9888; </span>
             <span class="count-text">{length} / {maxLength}</span>
-            <span if:true={isOver}> &mdash; over limit</span>
+            <span lwc:if={isOver}> &mdash; over limit</span>
         </p>
         <p class="assistive" role="status" aria-live="polite">{announcement}</p>
     </div>
